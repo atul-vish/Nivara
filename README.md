@@ -21,7 +21,7 @@ An AI-powered logistics intelligence and orchestration platform combining Agenti
 
 ---
 
-## 📌 Overview
+## Overview
 
 Nivara is an intelligent cold-chain orchestration platform designed to improve operational visibility, streamline logistics investigations, and support data-driven decision-making across supply-chain operations.
 
@@ -38,7 +38,7 @@ The platform combines two major intelligence layers:
 
 These capabilities work together through a LangGraph-powered orchestration system.
 
-### 🎯 Project Objectives
+### Project Objectives
 
 * Transform natural-language questions into actionable operational insights.
 * Enable intelligent investigation of logistics and fleet performance.
@@ -49,9 +49,9 @@ These capabilities work together through a LangGraph-powered orchestration syste
 
 ---
 
-## ⭐ Key Features
+## Key Features
 
-### 1. 🤖 Agentic AI Orchestration
+### 1. Agentic AI Orchestration
 
 Nivara uses LangGraph to coordinate an intelligent agent workflow.
 
@@ -72,7 +72,7 @@ The orchestration workflow follows:
 
 The system uses a conditional tool-routing mechanism to decide whether additional tool execution is necessary.
 
-### 2. 🔍 Retrieval-Augmented Generation (RAG)
+### 2. Retrieval-Augmented Generation (RAG)
 
 Nivara integrates a RAG pipeline to provide context-aware answers using operational SOP documentation.
 
@@ -89,7 +89,7 @@ Instead of relying exclusively on the LLM's internal knowledge, the system retri
 
 **Technology:** Pinecone, LangChain, Embedding Models, DeepSeek API.
 
-### 3. 📊 SQL-Based Logistics Intelligence
+### 3. SQL-Based Logistics Intelligence
 
 The platform connects to Microsoft SQL Server to analyze structured logistics and fleet information.
 
@@ -112,7 +112,7 @@ Users can ask operational questions without manually writing SQL queries.
 * Guarded query execution.
 * Operational statistics through API endpoints.
 
-### 4. 🛡️ SQL Safety & AI Guardrails
+### 4. SQL Safety & AI Guardrails
 
 Database security is an important component of Nivara.
 
@@ -129,7 +129,7 @@ The platform incorporates SQL guardrails to reduce the risks associated with AI-
 
 The objective is to ensure that the AI agent does not receive unrestricted database access.
 
-### 5. 🧠 Context-Aware LLM Integration
+### 5. Context-Aware LLM Integration
 
 Nivara uses DeepSeek API as its cloud-based reasoning model.
 
@@ -143,7 +143,7 @@ The LLM works with the orchestration layer, retrieved SOP context, and SQL tool 
 * Structured operational responses.
 * Retrieval-grounded generation.
 
-### 6. 📈 Operational Analytics Dashboard
+### 6. Operational Analytics Dashboard
 
 Nivara provides a dedicated frontend connected to FastAPI endpoints.
 
@@ -157,7 +157,7 @@ The dashboard is designed to present logistics information and allow users to in
 * API-driven information retrieval.
 * Interactive operational investigation.
 
-### 7. 📝 Audit & Observability
+### 7. Audit & Observability
 
 The platform includes an audit API endpoint to support operational traceability.
 
@@ -171,7 +171,7 @@ The architecture is designed to support:
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 Nivara follows a modular architecture that separates the frontend, API layer, AI orchestration, retrieval system, and structured database.
 
@@ -250,7 +250,7 @@ The current implementation also incorporates:
 
 ---
 
-## 📂 Dataset & Data Engineering
+## Dataset & Data Engineering
 
 Nivara uses a logistics dataset:
 
@@ -304,7 +304,7 @@ FROM FDE_VIEWS.VW_ACTIVE_FLEET;
 
 ---
 
-## 🧪 Testing & Quality Assurance
+## Testing & Quality Assurance
 
 Reliability is an important part of Nivara's engineering architecture.
 
@@ -364,7 +364,7 @@ python -m pytest tests/ \
 
 ---
 
-## 📊 Performance & Evaluation
+## Performance & Evaluation
 
 Nivara is designed around operational intelligence rather than conventional image-classification or prediction accuracy.
 
@@ -405,7 +405,7 @@ This will make it possible to measure retrieval quality, agent routing accuracy,
 
 ---
 
-## 🔌 API Endpoints
+## API Endpoints
 
 The FastAPI backend currently exposes the following primary endpoints:
 
@@ -429,7 +429,7 @@ The endpoint accepts conversational queries from the frontend and passes them th
 
 ---
 
-## 🚀 Installation & Setup
+## Installation & Setup
 
 ### Prerequisites
 
@@ -540,7 +540,7 @@ Production deployment should use private database networking, authenticated API 
 
 ---
 
-## 🔐 Security Considerations
+## Security Considerations
 
 Nivara incorporates security at the application and database levels.
 
@@ -558,7 +558,7 @@ The goal is to make AI-driven operational workflows more predictable, traceable,
 
 ---
 
-## 🔮 Future Roadmap
+## Future Roadmap
 
 Planned improvements include:
 
@@ -576,7 +576,7 @@ Planned improvements include:
 
 ---
 
-## 💡 What Makes Nivara Different?
+## What Makes Nivara Different?
 
 Nivara is not simply another chatbot connected to a database.
 
@@ -595,7 +595,7 @@ The central idea is to combine structured enterprise data, unstructured operatio
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **Atul Vishwakarma**
 
@@ -605,7 +605,7 @@ GitHub: https://github.com/atul-vish
 
 ---
 
-## ⭐ Support
+## Support
 
 If you find Nivara interesting, consider giving this repository a ⭐ on GitHub.
 
